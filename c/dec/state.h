@@ -318,9 +318,6 @@ struct BrotliDecoderStateStruct {
   int copy_length;
   int distance_code;
 
-  uint8_t dist_htree_index;
-  /* TODO(eustas): +3 bytes padding */
-
   /* Less used attributes are at the end of this struct. */
 
   brotli_decoder_metadata_start_func metadata_start_func;

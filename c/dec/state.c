@@ -133,7 +133,6 @@ void BrotliDecoderStateMetablockBegin(BrotliDecoderState* s) {
   s->context_map_slice = NULL;
   s->literal_htree = NULL;
   s->dist_context_map_slice = NULL;
-  s->dist_htree_index = 0;
   s->context_lookup = NULL;
   s->literal_hgroup.codes = NULL;
   s->literal_hgroup.htrees = NULL;
